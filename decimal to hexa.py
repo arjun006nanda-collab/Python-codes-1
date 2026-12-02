@@ -1,0 +1,11 @@
+num=int(input("enter the decimal number:"))
+octal=oct(num)
+print("octal:",octal)
+
+num=int(input("enter the decimal number:"))
+oct=hex(num)
+print("hexadecimal:",octal)
+
+num=int(input("enter the decimal number:"))
+decimal=int(num)
+print("decimal:,",decimal)
